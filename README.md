@@ -76,14 +76,6 @@ ICFAI Tech, Hyderabad
 
 ---
 
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Anupoju-Suma&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Anupoju-Suma&layout=compact&theme=tokyonight)
-
----
-
 ## Let's Connect
 
 - 🌐 Portfolio: [Visit Portfolio](https://sumaportfolio-84bhafjer-anupoju-suma.vercel.app)
