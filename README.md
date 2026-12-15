@@ -2,7 +2,7 @@
 
 ### Frontend Developer from Hyderabad, India
 
-[Portfolio](https://sumaportfolio-84bhafjer-anupoju-suma.vercel.app) | [LinkedIn](www.linkedin.com/in/anupoju-suma-040771320) | [Email](mailto:anupsuma818@gmail.com)
+[Portfolio](https://sumaportfolio-84bhafjer-anupoju-suma.vercel.app) | [LinkedIn](https://www.linkedin.com/in/anupoju-suma-040771320/) | [Email](mailto:anupsuma818@gmail.com)
 
 ---
 
